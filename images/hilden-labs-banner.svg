@@ -1,8 +1,82 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1774" height="887" viewBox="0 0 1774 887" role="img" aria-label="Hilden Labs med ORM och Hilden Calc">
-<defs><radialGradient id="bg" cx=".72" cy=".50" r=".65"><stop stop-color="#254d48"/><stop offset="1" stop-color="#0b141f"/></radialGradient><pattern id="grid" width="56" height="56" patternUnits="userSpaceOnUse"><path d="M56 0H0V56" stroke="#b0e8d2" stroke-opacity=".07" fill="none"/></pattern></defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="1774" height="887" viewBox="0 0 1774 887" role="img" aria-labelledby="title desc">
+<title id="title">Hilden Labs – spel och verktyg</title>
+<desc id="desc">BananKrig, ORM, Hilden Calc, Livslinjen och Närvaro i Hilden Labs.</desc>
+<defs>
+  <radialGradient id="bg" cx=".72" cy=".50" r=".65"><stop stop-color="#254d48"/><stop offset="1" stop-color="#0b141f"/></radialGradient>
+  <pattern id="grid" width="56" height="56" patternUnits="userSpaceOnUse"><path d="M56 0H0V56" stroke="#b0e8d2" stroke-opacity=".07" fill="none"/></pattern>
+  <linearGradient id="banana" x2="1" y2="1"><stop stop-color="#282653"/><stop offset="1" stop-color="#151a3a"/></linearGradient>
+  <linearGradient id="snake" x2="1" y2="1"><stop stop-color="#24483a"/><stop offset="1" stop-color="#101d1b"/></linearGradient>
+  <linearGradient id="calc" x2="1" y2="1"><stop stop-color="#243a51"/><stop offset="1" stop-color="#142334"/></linearGradient>
+  <linearGradient id="life" x2="1" y2="1"><stop stop-color="#293a42"/><stop offset="1" stop-color="#17242a"/></linearGradient>
+  <linearGradient id="attendance" x2="1" y2="1"><stop stop-color="#274b49"/><stop offset="1" stop-color="#10252e"/></linearGradient>
+</defs>
 <rect width="1774" height="887" fill="url(#bg)"/><rect width="1774" height="887" fill="url(#grid)"/>
-<g fill="none" stroke="#99e5cf" stroke-opacity=".2"><ellipse cx="1200" cy="440" rx="520" ry="260" transform="rotate(-25 1200 440)"/><ellipse cx="1200" cy="440" rx="540" ry="290" transform="rotate(23 1200 440)"/><circle cx="1200" cy="440" r="340"/></g>
-<g transform="translate(705 122)"><rect width="760" height="132" rx="22" fill="#101b24" stroke="#548376"/><rect x="25" y="25" width="82" height="82" rx="15" fill="#99e5cf"/><text x="66" y="85" text-anchor="middle" font-family="system-ui,sans-serif" font-size="60" font-weight="800" fill="#13241e">H</text><text x="129" y="82" font-family="system-ui,sans-serif" font-size="57" font-weight="800" fill="#e8f7f1" letter-spacing="3">HILDEN LABS</text></g>
-<g transform="translate(740 310)"><rect width="340" height="365" rx="30" fill="#101d1b" stroke="#629c86" stroke-width="2"/><path d="M75 67H38V135H103V89H144V135H185V67H226V135H278V82H304" fill="none" stroke="#69ce9d" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/><rect x="293" y="69" width="27" height="26" rx="8" fill="#b5ffe0"/><circle cx="310" cy="77" r="2.5" fill="#101d1b"/><circle cx="310" cy="87" r="2.5" fill="#101d1b"/><rect x="34" y="31" width="14" height="14" rx="2" fill="#f4c66e"/><text x="170" y="237" fill="#b5ffe0" font-family="system-ui,sans-serif" font-size="55" font-weight="800" text-anchor="middle" letter-spacing="8">ORM.</text><text x="170" y="290" text-anchor="middle" fill="#a4cdbb" font-family="system-ui,sans-serif" font-size="23">ARCADE 001</text></g>
-<g transform="translate(1120 310)"><rect width="340" height="365" rx="30" fill="#142334" stroke="#668fae" stroke-width="2"/><rect x="87" y="40" width="166" height="158" rx="19" fill="#1b3045" stroke="#8ae0ca" stroke-width="3"/><rect x="103" y="55" width="134" height="42" rx="8" fill="#0e1922"/><text x="223" y="85" text-anchor="end" font-size="29" font-family="monospace" fill="#8ae0ca">42</text><path d="M116 125h24m-12-12v24m71-12h24m-102 30l15 15m-15 0l15-15m65 6h20m-20 9h20" stroke="#b0d0e9" stroke-width="5" stroke-linecap="round"/><text x="170" y="250" fill="#b8f1e3" font-family="system-ui,sans-serif" font-size="51" font-weight="800" text-anchor="middle" letter-spacing="5">CALC.</text><text x="170" y="290" text-anchor="middle" fill="#a3b8d0" font-family="system-ui,sans-serif" font-size="23">TOOL 002</text></g>
+<g fill="none" stroke="#99e5cf" stroke-opacity=".17"><ellipse cx="1190" cy="440" rx="540" ry="260" transform="rotate(-25 1190 440)"/><ellipse cx="1190" cy="440" rx="540" ry="290" transform="rotate(23 1190 440)"/><circle cx="1190" cy="440" r="340"/></g>
+<g font-family="system-ui, sans-serif">
+  <g transform="translate(744 90)">
+    <rect width="820" height="116" rx="23" fill="#101b24" stroke="#548376" stroke-width="2"/>
+    <rect x="23" y="21" width="74" height="74" rx="15" fill="#99e5cf"/>
+    <text x="60" y="75" text-anchor="middle" font-size="51" font-weight="800" fill="#13241e">H</text>
+    <text x="120" y="69" font-size="54" font-weight="800" fill="#e8f7f1" letter-spacing="3">HILDEN LABS</text>
+    <text x="795" y="97" text-anchor="end" font-size="18" font-weight="600" fill="#abcfc3" letter-spacing="2">SPEL &amp; VERKTYG</text>
+  </g>
+  <!-- Two arcade games -->
+  <g transform="translate(744 230)">
+    <rect width="400" height="248" rx="25" fill="url(#banana)" stroke="#d8b35a" stroke-width="2"/>
+    <g transform="translate(120 12) scale(.76)">
+      <path d="M18 156V91h26v65h9V72h36v84h8v-49h27v49h12V62h36v94" fill="#53618a"/>
+      <path d="M31 106h8m-8 13h8m24-33h8m-8 15h8m-8 15h8m80-39h12m-12 15h12m-12 15h12" stroke="#e7a855" stroke-width="5"/>
+      <path d="M43 42Q77 115 146 41L155 49Q137 120 80 104Q49 96 33 50Z" fill="#ffd34c" stroke="#7b4d1d" stroke-width="4"/>
+      <path d="M48 50Q80 100 137 53" fill="none" stroke="#fff0a1" stroke-width="5" stroke-linecap="round"/>
+      <path d="M40 42l-6-8m116 8 8-8" stroke="#9b5b2a" stroke-width="8" stroke-linecap="round"/>
+      <path d="m100 122 8-14 5 15 16-1-9 12 7 13-16-3-12 10v-16l-15-7Z" fill="#ff943f"/>
+    </g>
+    <text x="200" y="180" text-anchor="middle" font-size="43" font-weight="800" fill="#ffe08a" letter-spacing="1">BANANKRIG</text>
+    <text x="200" y="216" text-anchor="middle" font-size="19" fill="#d7c9ee" letter-spacing="2">ONLINE · DUELL</text>
+  </g>
+  <g transform="translate(1164 230)">
+    <rect width="400" height="248" rx="25" fill="url(#snake)" stroke="#629c86" stroke-width="2"/>
+    <g transform="translate(49 35)">
+      <path d="M65 30H30V85H85V48H120V85H160V30H200V85H255V44H290" fill="none" stroke="#69ce9d" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="278" y="32" width="23" height="24" rx="7" fill="#b5ffe0"/><circle cx="293" cy="39" r="2" fill="#101d1b"/><circle cx="293" cy="49" r="2" fill="#101d1b"/>
+      <rect x="25" y="5" width="11" height="11" rx="2" fill="#f4c66e"/>
+    </g>
+    <text x="200" y="180" text-anchor="middle" font-size="48" font-weight="800" fill="#b5ffe0" letter-spacing="7">ORM.</text>
+    <text x="200" y="216" text-anchor="middle" font-size="19" fill="#a4cdbb" letter-spacing="2">RETRO · TOPPLISTA</text>
+  </g>
+  <!-- Everyday tools -->
+  <g transform="translate(744 498)">
+    <rect width="260" height="246" rx="23" fill="url(#calc)" stroke="#668fae" stroke-width="2"/>
+    <g transform="translate(77 23)">
+      <rect width="106" height="113" rx="14" fill="#1b3045" stroke="#8ae0ca" stroke-width="3"/>
+      <rect x="12" y="11" width="82" height="33" rx="7" fill="#0e1922"/>
+      <text x="85" y="35" text-anchor="end" font-size="24" font-family="monospace" fill="#8ae0ca">42</text>
+      <path d="M24 65h19m-9.5-9.5v19m35-9.5h19m-62 24l14 14m-14 0l14-14m27 4h20m-20 9h20" stroke="#b0d0e9" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <text x="130" y="181" text-anchor="middle" font-size="31" font-weight="800" fill="#b8f1e3">HILDEN CALC</text>
+    <text x="130" y="215" text-anchor="middle" font-size="18" fill="#a3b8d0" letter-spacing="1">MATEMATIK · AI</text>
+  </g>
+  <g transform="translate(1024 498)">
+    <rect width="260" height="246" rx="23" fill="url(#life)" stroke="#897fae" stroke-width="2"/>
+    <g transform="translate(28 37)">
+      <g fill="#548a79"><rect width="25" height="25" rx="5"/><rect x="36" width="25" height="25" rx="5"/></g>
+      <rect x="72" width="25" height="25" rx="5" fill="#79b8ec"/><rect x="108" width="25" height="25" rx="5" fill="#99e5cf"/><rect x="144" width="25" height="25" rx="5" fill="#c6a6ef"/><rect x="180" width="25" height="25" rx="5" fill="#61757b"/>
+      <path d="M12 68H193" stroke="#638b83" stroke-width="3"/>
+      <g stroke="#537d73" stroke-width="1.5"><path d="M12 53V84M48 53V84M84 53V84M120 53V84M156 53V84M193 53V84"/></g>
+      <circle cx="12" cy="68" r="6" fill="#548a79"/><circle cx="84" cy="68" r="7" fill="#79b8ec"/><circle cx="120" cy="68" r="10" fill="#99e5cf"/><circle cx="156" cy="68" r="7" fill="#c6a6ef"/>
+    </g>
+    <text x="130" y="181" text-anchor="middle" font-size="31" font-weight="800" fill="#e2d9ff">LIVSLINJEN</text>
+    <text x="130" y="215" text-anchor="middle" font-size="18" fill="#b8b4c9" letter-spacing="1">LIVSKALENDER</text>
+  </g>
+  <g transform="translate(1304 498)">
+    <rect width="260" height="246" rx="23" fill="url(#attendance)" stroke="#629c86" stroke-width="2"/>
+    <g transform="translate(62 9) scale(.72)">
+      <g stroke="#639084" fill="none" stroke-width="1" opacity=".5"><path d="M27 53h138M27 88h138M27 123h138M27 158h138M53 27v138M88 27v138M123 27v138M158 27v138"/></g>
+      <path d="M96 149S46 112 46 81a50 50 0 01100 0c0 31-50 68-50 68Z" fill="#a1e7c9"/>
+      <path d="m73 81 16 16 30-32" stroke="#1a4038" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="96" cy="155" r="4" fill="#e6be7b"/>
+    </g>
+    <text x="130" y="181" text-anchor="middle" font-size="36" font-weight="800" fill="#b5ffe0">NÄRVARO</text>
+    <text x="130" y="215" text-anchor="middle" font-size="18" fill="#abcfc3" letter-spacing="1">ARBETE · PENDLING</text>
+  </g>
+</g>
 </svg>
