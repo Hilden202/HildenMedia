@@ -1248,3 +1248,21 @@ textarea:focus-visible {
     transition-duration: 0.01ms !important;
   }
 }
+/* Labs banner: keep the five illustrated app cards visible next to the text. */
+.project-card[aria-labelledby="proj-labs-title"] .project-preview::after {
+  background: linear-gradient(180deg, rgba(3, 7, 13, 0.04), rgba(3, 7, 13, 0.22));
+}
+@media (min-width: 901px) {
+  .project-card[aria-labelledby="proj-labs-title"] .project-copy {
+    width: min(38%, 430px);
+  }
+  .project-card[aria-labelledby="proj-labs-title"] .project-preview::after {
+    background: linear-gradient(90deg, rgba(3, 7, 13, 0.78), rgba(3, 7, 13, 0.22) 35%, transparent 55%),
+      linear-gradient(180deg, rgba(3, 7, 13, 0.04), rgba(3, 7, 13, 0.22));
+  }
+}
+@media (max-width: 900px) {
+  .project-card[aria-labelledby="proj-labs-title"] .project-preview img {
+    object-position: right center;
+  }
+}
